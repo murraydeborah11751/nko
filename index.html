@@ -1,0 +1,1662 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <!-- 爬虫索引与统计代码 -->
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>91。cnwwW</title>
+    <meta name="description" content="撸管戒不掉怎么办困扰着众多男性，背后是生理需求与心理依赖的复杂交织。本文从神经科学、行为心理学、日常情境管理多个层面，提供一套温和而坚定的戒除方法论，包含替代习惯构建、冲动复盘训练与防复发策略，帮助每一位读者走出循环，重获生活掌控。现在就查看科学方案。">
+    <meta name="keywords" content="撸管戒不掉怎么办,戒除自慰方法,成瘾心理干预,行为替代训练,男性自律重建,科学戒除指南,健康生活管理">
+    <style>
+        /* ===== 全局变量与基础样式 ===== */
+        :root {
+            --primary: #4F46E5;
+            --secondary: #0EA5E9;
+            --accent: #F59E0B;
+            --bg-dark: #0F172A;
+            --bg-light: #F1F5F9;
+            --card-dark: rgba(15, 23, 42, 0.68);
+            --card-light: rgba(255, 255, 255, 0.75);
+            --text-light: #F8FAFC;
+            --text-dark: #1E293B;
+            --text-gray: #5B6B7F;
+            --radius-pill: 70px;
+            --radius-round: 24px;
+            --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.06);
+            --shadow-md: 0 8px 30px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 16px 40px rgba(79, 70, 229, 0.12);
+            --transition: all 0.3s ease;
+        }
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.9;
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            opacity: 1;
+            animation: pageFade 0.8s ease both;
+        }
+        @keyframes pageFade {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        h1,
+        h2,
+        h3 {
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        h2 {
+            font-size: 32px;
+        }
+        p {
+            color: var(--text-gray);
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        ul {
+            list-style: none;
+        }
+        /* ===== 滚动进度条 ===== */
+        #progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            width: 0%;
+            background: linear-gradient(90deg, var(--primary), var(--secondary));
+            z-index: 10000;
+            transition: width 0.1s ease;
+        }
+        /* ===== 固定导航栏 ===== */
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 999;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .navbar .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 70px;
+        }
+        .navbar .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .navbar .logo-icon {
+            width: 42px;
+            height: 42px;
+            flex-shrink: 0;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(79, 70, 229, 0.4);
+        }
+        .navbar .logo-icon svg {
+            width: 26px;
+            height: 26px;
+            fill: none;
+            stroke: #fff;
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+        .navbar .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-light);
+            letter-spacing: 1px;
+        }
+        .navbar .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+        .navbar .nav-menu a {
+            color: rgba(248, 250, 252, 0.8);
+            font-size: 15px;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        .navbar .nav-menu a::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: var(--transition);
+        }
+        .navbar .nav-menu a:hover {
+            color: #fff;
+        }
+        .navbar .nav-menu a:hover::after {
+            width: 100%;
+        }
+        .navbar .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 26px;
+            cursor: pointer;
+        }
+        /* ===== Banner首屏 ===== */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            background: linear-gradient(135deg, #0F172A 0%, #1E2A4A 50%, #0F172A 100%);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+        }
+        .banner::before {
+            content: "";
+            position: absolute;
+            width: 560px;
+            height: 560px;
+            background: radial-gradient(circle, rgba(79, 70, 229, 0.3), transparent 70%);
+            top: -120px;
+            right: -80px;
+            border-radius: 50%;
+            animation: glowPulse 6s ease-in-out infinite;
+        }
+        .banner::after {
+            content: "";
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(14, 165, 233, 0.2), transparent 70%);
+            bottom: -100px;
+            left: -100px;
+            border-radius: 50%;
+            animation: glowPulse 8s ease-in-out infinite reverse;
+        }
+        @keyframes glowPulse {
+            0%,
+            100% {
+                opacity: 0.6;
+                transform: scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1.08);
+            }
+        }
+        .banner .banner-content {
+            position: relative;
+            z-index: 2;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        .banner-left {
+            flex: 1 1 480px;
+            min-width: 320px;
+        }
+        .banner-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--primary);
+            font-size: 14px;
+            font-weight: 600;
+            padding: 8px 18px;
+            border-radius: 50px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            margin-bottom: 24px;
+        }
+        .banner-badge i {
+            font-style: normal;
+            font-size: 16px;
+        }
+        .banner-left h1 {
+            font-size: 44px;
+            color: #fff;
+            margin-bottom: 16px;
+            letter-spacing: 1px;
+            line-height: 1.2;
+        }
+        .banner-left .sub-desc {
+            color: rgba(226, 232, 240, 0.8);
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+            max-width: 480px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .banner-tags .tag {
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: rgba(248, 250, 252, 0.9);
+            font-size: 13px;
+            padding: 6px 16px;
+            border-radius: 40px;
+            backdrop-filter: blur(6px);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: #fff;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 14px 32px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 8px 24px rgba(79, 70, 229, 0.3);
+            transition: var(--transition);
+        }
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(79, 70, 229, 0.4);
+        }
+        .btn-outline {
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            font-size: 16px;
+            padding: 14px 30px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition);
+            backdrop-filter: blur(4px);
+        }
+        .btn-outline:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-3px);
+        }
+        .banner-right {
+            flex: 0 1 520px;
+            min-width: 340px;
+            display: flex;
+            justify-content: center;
+        }
+        .monitor {
+            width: 100%;
+            max-width: 520px;
+            background: rgba(15, 23, 42, 0.9);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            backdrop-filter: blur(12px);
+        }
+        .monitor .status-bar {
+            height: 44px;
+            background: rgba(255, 255, 255, 0.06);
+            display: flex;
+            align-items: center;
+            padding: 0 16px;
+            gap: 8px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .monitor .status-bar .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #EF4444;
+        }
+        .monitor .status-bar .dot:nth-child(2) {
+            background: #F59E0B;
+        }
+        .monitor .status-bar .dot:nth-child(3) {
+            background: #10B981;
+        }
+        .monitor .status-bar .url {
+            margin-left: auto;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.6);
+            background: rgba(255, 255, 255, 0.08);
+            padding: 4px 14px;
+            border-radius: 20px;
+        }
+        .monitor .monitor-body {
+            display: flex;
+            height: 300px;
+            padding: 20px;
+            gap: 16px;
+        }
+        .monitor-body .m-left {
+            flex: 0 0 90px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+        }
+        .monitor-body .m-left .app-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        .monitor-body .m-left .app-name {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.7);
+            text-align: center;
+            line-height: 1.3;
+        }
+        .monitor-body .m-center {
+            flex: 1 1 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 16px;
+            padding: 12px;
+        }
+        .monitor-body .m-right {
+            flex: 0 0 120px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 12px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 16px;
+            padding: 16px;
+        }
+        .m-right .data-item {
+            text-align: center;
+        }
+        .m-right .data-item .data-label {
+            font-size: 11px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 2px;
+        }
+        .m-right .data-item .data-value {
+            font-size: 18px;
+            font-weight: 700;
+            color: #fff;
+        }
+        .m-right .data-item .data-trend {
+            font-size: 11px;
+            color: #10B981;
+        }
+        /* ===== 通用Section ===== */
+        .section {
+            padding: 90px 0;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-header h2 {
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+        .section-header .section-sub {
+            font-size: 16px;
+            color: var(--text-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .section-divider {
+            width: 48px;
+            height: 4px;
+            border-radius: 4px;
+            background: var(--primary);
+            margin: 20px auto 0;
+        }
+        /* ===== 核心优势 ===== */
+        .advantage-section {
+            background: linear-gradient(145deg, #F8FAFC, #EEF2F7);
+            position: relative;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            margin-top: 20px;
+        }
+        .advantage-card {
+            background: var(--card-dark);
+            border-radius: var(--radius-pill);
+            padding: 40px 32px;
+            text-align: center;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: var(--transition);
+            backdrop-filter: blur(12px);
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 255, 255, 0.2);
+            box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+        }
+        .advantage-card .adv-icon {
+            width: 72px;
+            height: 72px;
+            margin: 0 auto 20px;
+            border-radius: 24px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 8px 24px rgba(79, 70, 229, 0.3);
+        }
+        .advantage-card h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: #fff;
+        }
+        .advantage-card p {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+        }
+        /* ===== 精选视频 ===== */
+        .video-section {
+            background: var(--bg-light);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+        }
+        .video-card {
+            background: var(--card-light);
+            border-radius: var(--radius-round);
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: var(--shadow-sm);
+            transition: var(--transition);
+            backdrop-filter: blur(8px);
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(79, 70, 229, 0.2);
+        }
+        .video-thumbnail {
+            height: 180px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .video-thumbnail .category-tag {
+            position: absolute;
+            top: 14px;
+            left: 14px;
+            background: rgba(15, 23, 42, 0.6);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            backdrop-filter: blur(4px);
+        }
+        .play-btn {
+            width: 54px;
+            height: 54px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: var(--primary);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+            transition: var(--transition);
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.1);
+        }
+        .video-duration {
+            position: absolute;
+            right: 14px;
+            bottom: 14px;
+            background: rgba(15, 23, 42, 0.7);
+            color: #fff;
+            font-size: 12px;
+            padding: 4px 12px;
+            border-radius: 20px;
+        }
+        .video-info {
+            padding: 20px;
+        }
+        .video-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-gray);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-gray);
+            margin-bottom: 12px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-meta span i {
+            font-style: normal;
+        }
+        .video-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .video-tags .tag {
+            background: #EEF2F7;
+            color: var(--text-gray);
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 16px;
+        }
+        .video-tags .tag.tag-video {
+            background: var(--primary);
+            color: #fff;
+        }
+        /* ===== 相关资讯 ===== */
+        .news-section {
+            background: #EEF2F7;
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--card-light);
+            border-radius: var(--radius-round);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: var(--shadow-sm);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+            transition: var(--transition);
+            backdrop-filter: blur(8px);
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-md);
+            border-color: rgba(79, 70, 229, 0.15);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--text-dark);
+            line-height: 1.4;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 48px;
+        }
+        .news-excerpt {
+            font-size: 14px;
+            color: var(--text-gray);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            flex: 1 1 auto;
+        }
+        .news-link {
+            margin-top: auto;
+            padding-top: 16px;
+            font-size: 14px;
+            color: var(--text-gray);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+        .news-link:hover {
+            color: var(--primary);
+        }
+        /* ===== FAQ ===== */
+        .faq-section {
+            background: var(--bg-light);
+        }
+        .faq-list {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-item {
+            background: var(--card-light);
+            border-radius: var(--radius-round);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: var(--shadow-sm);
+            overflow: hidden;
+            transition: var(--transition);
+        }
+        .faq-item:hover {
+            box-shadow: var(--shadow-md);
+            border-color: rgba(79, 70, 229, 0.15);
+        }
+        .faq-question {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            padding: 22px 28px;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            width: 100%;
+            text-align: left;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            transition: var(--transition);
+        }
+        .faq-question i {
+            font-size: 20px;
+            width: 28px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-question .arrow {
+            margin-left: auto;
+            font-size: 18px;
+            color: var(--text-gray);
+            transition: var(--transition);
+        }
+        .faq-item.active .faq-question .arrow {
+            transform: rotate(180deg);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            padding: 0 28px;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+            padding: 0 28px 24px;
+        }
+        .faq-answer ul {
+            padding-left: 18px;
+            list-style: disc;
+        }
+        .faq-answer li {
+            font-size: 15px;
+            line-height: 1.8;
+            color: var(--text-gray);
+            margin-bottom: 6px;
+        }
+        /* ===== 评论模块 ===== */
+        .comment-section {
+            background: #EEF2F7;
+        }
+        .comment-wrap {
+            display: grid;
+            grid-template-columns: 380px 1fr;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .comment-form-card {
+            background: var(--card-light);
+            border-radius: var(--radius-round);
+            padding: 28px;
+            box-shadow: var(--shadow-sm);
+            align-self: start;
+        }
+        .comment-form-card form {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            width: 100%;
+            padding: 14px 18px;
+            border: 1px solid rgba(203, 213, 225, 0.8);
+            border-radius: 16px;
+            font-size: 15px;
+            font-family: inherit;
+            background: rgba(255, 255, 255, 0.8);
+            transition: var(--transition);
+            outline: none;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+        }
+        .comment-form-card textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .comment-form-card .submit-btn {
+            align-self: flex-start;
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+        .comment-form-card .submit-btn:hover {
+            background: var(--primary);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+        }
+        .comment-list {
+            background: var(--card-light);
+            border-radius: var(--radius-round);
+            padding: 28px;
+            max-height: 600px;
+            overflow-y: auto;
+            box-shadow: var(--shadow-sm);
+        }
+        .comment-item {
+            background: var(--bg-light);
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+        .comment-item .comment-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+        .comment-item .avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            color: #fff;
+            font-weight: 700;
+        }
+        .comment-item .nickname {
+            font-weight: 600;
+            font-size: 15px;
+            color: var(--text-dark);
+        }
+        .comment-item .time {
+            margin-left: auto;
+            font-size: 12px;
+            color: var(--text-gray);
+        }
+        .comment-item .comment-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            font-size: 12px;
+            background: rgba(79, 70, 229, 0.1);
+            color: var(--primary);
+            padding: 3px 10px;
+            border-radius: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-item .comment-content {
+            font-size: 14px;
+            line-height: 1.8;
+            color: var(--text-dark);
+            margin-bottom: 10px;
+        }
+        .comment-item .comment-footer {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 13px;
+            color: var(--text-gray);
+        }
+        .comment-item .comment-footer .reply-btn {
+            font-size: 13px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .comment-item .comment-footer .reply-btn:hover {
+            color: var(--primary);
+        }
+        .comment-item .comment-footer .like {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .comment-list .load-more {
+            text-align: center;
+            color: var(--text-gray);
+            font-size: 14px;
+            padding: 10px 0 0;
+        }
+        .comment-list .load-more i {
+            display: block;
+            font-size: 20px;
+            animation: bounceDown 1.5s infinite;
+        }
+        @keyframes bounceDown {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(6px);
+            }
+        }
+        /* ===== 页脚 ===== */
+        .footer {
+            background: var(--bg-dark);
+            color: rgba(255, 255, 255, 0.6);
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        .footer .copyright {
+            margin-bottom: 6px;
+        }
+        .footer .disclaimer {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 13px;
+            color: rgba(255, 255, 255, 0.4);
+        }
+        /* ===== 响应式 ===== */
+        @media (max-width: 992px) {
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-wrap {
+                grid-template-columns: 1fr;
+            }
+            .banner-content {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .banner-right {
+                width: 100%;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: rgba(15, 23, 42, 0.95);
+                padding: 20px;
+                gap: 14px;
+            }
+            .nav-menu.active {
+                display: flex;
+            }
+            .menu-toggle {
+                display: block !important;
+            }
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .banner {
+                height: auto;
+                min-height: 600px;
+                padding: 100px 0 40px;
+            }
+            .banner-left h1 {
+                font-size: 32px;
+            }
+            .section {
+                padding: 60px 0;
+            }
+            h2 {
+                font-size: 26px;
+            }
+            .comment-list {
+                padding: 16px;
+            }
+        }
+        @media (max-width: 480px) {
+            .banner-content {
+                padding: 0 20px;
+            }
+            .banner-btns {
+                flex-direction: column;
+                width: 100%;
+            }
+            .btn-primary,
+            .btn-outline {
+                width: 100%;
+                text-align: center;
+            }
+            .comment-item .time {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 滚动进度条 -->
+    <div id="progress-bar"></div>
+    <!-- ===== 固定导航栏 ===== -->
+    <nav class="navbar">
+        <div class="nav-inner">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3 L16 7 L12 11 L8 7 Z" style="fill:#fff;stroke:none;"/><path d="M12 13 L16 17 L12 21 L8 17 Z" style="fill:#fff;stroke:none;"/></svg>
+                </div>
+                <span class="logo-text">清源健康</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">互动评论</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="菜单">☰</button>
+        </div>
+    </nav>
+    <!-- ===== 首屏Banner ===== -->
+    <header class="banner" id="hero">
+        <canvas id="hero-particles"></canvas>
+        <div class="banner-content">
+            <div class="banner-left">
+                <span class="banner-badge"><i>✦</i> 从现在开始，做出改变</span>
+                <h1>科学戒除自慰，重获身心掌控</h1>
+                <p class="sub-desc">不再被冲动主导，不再因反复而自责。通过循证医学与行为心理学相结合的方法，帮你走出依赖循环。</p>
+                <div class="banner-tags">
+                    <span class="tag">行为干预</span>
+                    <span class="tag">心理调节</span>
+                    <span class="tag">习惯替代</span>
+                    <span class="tag">自律重建</span>
+                </div>
+                <div class="banner-btns">
+                    <button class="btn-primary" onclick="document.getElementById('section-advantage').scrollIntoView()">立即开始</button>
+                    <button class="btn-outline" onclick="document.getElementById('section-faq').scrollIntoView()">了解方法</button>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="monitor">
+                    <div class="status-bar">
+                        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                        <span class="url">qingyuan-health.cn</span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="m-left">
+                            <div class="app-icon">●</div>
+                            <span class="app-name">清源<br>计划</span>
+                        </div>
+                        <div class="m-center">
+                            <svg width="140" height="140" viewBox="0 0 140 140">
+                                <circle cx="70" cy="70" r="60" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="10"/>
+                                <circle cx="70" cy="70" r="60" fill="none" stroke="url(#grad)" stroke-width="10" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="63" id="ring"/>
+                                <defs><linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#4F46E5"/><stop offset="100%" stop-color="#0EA5E9"/></linearGradient></defs>
+                                <text x="70" y="68" text-anchor="middle" fill="#fff" font-size="28" font-weight="700">80%</text>
+                                <text x="70" y="88" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="12">掌控力</text>
+                            </svg>
+                        </div>
+                        <div class="m-right">
+                            <div class="data-item"><div class="data-label">连续坚持</div><div class="data-value">12天</div></div>
+                            <div class="data-item"><div class="data-label">冲动频率</div><div class="data-value">↓ 35%</div></div>
+                            <div class="data-item"><div class="data-label">睡眠质量</div><div class="data-value">↑ 28%</div></div>
+                            <div class="data-item"><div class="data-label">精力指数</div><div class="data-value">86/100</div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ===== 核心优势 ===== -->
+    <section class="section advantage-section" id="section-advantage">
+        <div class="container">
+            <div class="section-header">
+                <h2>六大核心优势，助你走出困扰</h2>
+                <p class="section-sub">方法需要科学，行动需要方向。我们沉淀了一套完整的自我管理系统。</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card">
+                    <div class="adv-icon">🧬</div>
+                    <h3>科学认知框架</h3>
+                    <p>基于神经科学解释成瘾回路，让你看清冲动产生的底层逻辑。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="adv-icon">📋</div>
+                    <h3>分阶戒除计划</h3>
+                    <p>从觉察记录到替代反应，四阶段递进式设计，不让人遥不可及。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="adv-icon">🧠</div>
+                    <h3>心理干预技术</h3>
+                    <p>引入CBT认知行为疗法核心技巧，重塑对冲动的自动反应模式。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="adv-icon">🔄</div>
+                    <h3>行为替代方案</h3>
+                    <p>当冲动来袭，用运动、冷感刺激、呼吸调节等健康方式替代旧反应。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="adv-icon">📊</div>
+                    <h3>数据追踪工具</h3>
+                    <p>记录每个关键节点，用可视化的进展增强持续行动的信心。</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="adv-icon">🤝</div>
+                    <h3>共鸣与支持</h3>
+                    <p>每次破戒都不必独自承受。这里提倡理解、看见与重新开始。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 精选视频 ===== -->
+    <section class="section video-section" id="section-video">
+        <div class="container">
+            <div class="section-header">
+                <h2>精选视频 <em style="color:var(--primary);font-style:normal;">· 深度解析</em></h2>
+                <p class="section-sub">用直观的方式学习可落地的戒除方法</p>
+            </div>
+            <div class="video-grid">
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#667EEA,#764BA2)">
+                        <span class="category-tag">📹 认知篇</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">08:26</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">识别成瘾信号的三个关键时刻</h3>
+                        <p class="video-desc">什么时间、什么场景、什么情绪最容易触发冲动？学会识别才能提前设防。</p>
+                        <div class="video-meta"><span>👁 45.2万</span><span>👍 1.3万</span></div>
+                        <div class="video-tags"><span class="tag tag-video">必看</span><span class="tag">入门</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#F093FB,#F5576C)">
+                        <span class="category-tag">📹 技巧篇</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">12:05</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">打破“冲动-行为”循环的5个替换反应</h3>
+                        <p class="video-desc">从冷水刺激到高强度间歇训练，科学验证的5个替代动作帮助即时降温。</p>
+                        <div class="video-meta"><span>👁 30.8万</span><span>👍 8900</span></div>
+                        <div class="video-tags"><span class="tag tag-video">热门</span><span class="tag">实用</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#43E97B,#38F9D7)">
+                        <span class="category-tag">📹 经验篇</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">09:30</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">被忽略的心法：从“禁止”到“转化”</h3>
+                        <p class="video-desc">不要只想着压抑，而是把能量导向创造性的生活目标，才是真正的可持续。</p>
+                        <div class="video-meta"><span>👁 52.7万</span><span>👍 2.1万</span></div>
+                        <div class="video-tags"><span class="tag tag-video">深度</span><span class="tag">启发</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#FF9A9E,#FAD0C4)">
+                        <span class="category-tag">📹 正念篇</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">15:00</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">10分钟正念冥想：冲动涌来时的自救</h3>
+                        <p class="video-desc">跟随引导，学会观察身体的感受而不被裹挟，给选择留出空间。</p>
+                        <div class="video-meta"><span>👁 68.3万</span><span>👍 3.4万</span></div>
+                        <div class="video-tags"><span class="tag tag-video">舒缓</span><span class="tag">冥想</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#A1C4FD,#C2E9FB)">
+                        <span class="category-tag">📹 关系篇</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">07:45</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">如何与伴侣坦诚沟通你的挣扎</h3>
+                        <p class="video-desc">羞愧只会让人躲进阴暗面，坦诚沟通才能获得理解与支持。</p>
+                        <div class="video-meta"><span>👁 22.5万</span><span>👍 6700</span></div>
+                        <div class="video-tags"><span class="tag">沟通</span><span class="tag">亲密关系</span></div>
+                    </div>
+                </div>
+                <div class="video-card">
+                    <div class="video-thumbnail" style="background:linear-gradient(135deg,#D299C2,#FEF9D7)">
+                        <span class="category-tag">📹 进阶篇</span>
+                        <div class="play-btn">▶</div>
+                        <span class="video-duration">10:20</span>
+                    </div>
+                    <div class="video-info">
+                        <h3 class="video-title">从戒除到自律：90天习惯重塑路径</h3>
+                        <p class="video-desc">不追求速成，用90天逐步替换旧习惯，建立稳定的生活节奏。</p>
+                        <div class="video-meta"><span>👁 18.9万</span><span>👍 5400</span></div>
+                        <div class="video-tags"><span class="tag tag-video">进阶</span><span class="tag">90天</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 相关资讯 ===== -->
+    <section class="section news-section" id="section-news">
+        <div class="container">
+            <div class="section-header">
+                <h2>相关资讯</h2>
+                <p class="section-sub">关注身心平衡，了解更多科学知识与健康资讯</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <article class="news-card">
+                    <div class="news-date">2026-02-15</div>
+                    <h3 class="news-title">过度自慰的生理信号与健康阈值参考</h3>
+                    <p class="news-excerpt">身体发出哪些信号意味着频率可能过高？本文从疲乏度、专注力、激素水平等维度给出通俗判断标准。</p>
+                    <a href="#section-news" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-02-08</div>
+                    <h3 class="news-title">运动替代法：如何用跑步清空焦虑感</h3>
+                    <p class="news-excerpt">高强度有氧运动能提升内啡肽分泌，研究表明，运动后的“平静期”是摆脱冲动的最佳窗口。</p>
+                    <a href="#section-news" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-28</div>
+                    <h3 class="news-title">睡眠质量不佳与行为失控的神经关联</h3>
+                    <p class="news-excerpt">睡眠不足会削弱前额叶控制力。改善睡眠可能比单纯意志力训练更有效。</p>
+                    <a href="#section-news" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2026-01-15</div>
+                    <h3 class="news-title">认知行为疗法在习惯戒除中的实际应用</h3>
+                    <p class="news-excerpt">CBT如何帮助来访者识别自动化思维、设计行为实验，逐步获得掌控感。</p>
+                    <a href="#section-news" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2025-12-28</div>
+                    <h3 class="news-title">短视频沉迷与冲动模式的相似性研究</h3>
+                    <p class="news-excerpt">即时反馈机制如何影响大脑奖赏回路，了解信息流成瘾有助于迁移理解。</p>
+                    <a href="#section-news" class="news-link">查看详情 →</a>
+                </article>
+                <article class="news-card">
+                    <div class="news-date">2025-12-10</div>
+                    <h3 class="news-title">专注力重建：戒除期间如何提升工作效率</h3>
+                    <p class="news-excerpt">当多余的欲望退去，注意力开始回归。分享几个提升专注力的微习惯。</p>
+                    <a href="#section-news" class="news-link">查看详情 →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 常见问题 FAQ ===== -->
+    <section class="section faq-section" id="section-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>常见问题</h2>
+                <p class="section-sub">基于科学证据与临床经验，为你解答戒除之路上的高频困惑</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item active">
+                    <button class="faq-question"><i>❓</i> 撸管频率多高才算过度？<span class="arrow">▼</span></button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>医学上没有统一的“标准次数”，关键看是否影响正常生活功能。</li>
+                            <li>若出现疲劳感加重、注意力下降、腰膝酸软等生理信号，可视为身体提醒。</li>
+                            <li>如果因自慰而回避社交、延误工作学习，则提示存在心理依赖。</li>
+                            <li>单次时间过长（超过1小时）或频率远超自身平均水平，需要关注。</li>
+                            <li>以“是否感到失控”为重要指标，比单纯数字更有参考意义。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><i>❓</i> 戒除期间出现“梦境破戒”算失败吗？<span class="arrow">▼</span></button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>梦境中的行为属于潜意识映射，并非主观选择，不必过度自责。</li>
+                            <li>梦遗是身体自然的排解机制，说明生理系统仍在正常运转。</li>
+                            <li>研究指出，过度关注“不能想”反而会导致日间思维反刍。</li>
+                            <li>正确做法是第二天照常执行计划，不因梦境“破罐破摔”。</li>
+                            <li>把注意力放在白天可控制的行为上，而非不可控的梦境。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><i>❓</i> 自慰成瘾与前列腺疾病有直接关联吗？<span class="arrow">▼</span></button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>适度自慰本身不直接导致前列腺疾病，但过度频繁可能引发局部充血。</li>
+                            <li>长期禁欲也可能影响前列腺液排出，关键在于“度”的平衡。</li>
+                            <li>如果出现尿频、会阴部不适，应及时就医检查而非自行归因。</li>
+                            <li>戒除过程中若突然完全停止，可能出现暂时性不适，通常可逐步适应。</li>
+                            <li>无论频率如何，保持规律作息和适度运动都是前列腺健康的基础。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><i>❓</i> 戒除后身体机能真的会恢复吗？<span class="arrow">▼</span></button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>多数人在减少频率后，感受到精力水平的回升和思维清晰度改善。</li>
+                            <li>身体机能的恢复与整体生活方式相关，仅靠戒除并不够。</li>
+                            <li>规律运动、充足睡眠、均衡营养共同决定恢复速度。</li>
+                            <li>部分人可能出现情绪波动，这是多巴胺系统重塑的正常过程。</li>
+                            <li>给自己4-6周的适应期，避免因短期波动而否定改变。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><i>❓</i> 深夜冲动来袭时可以借助哪些即时干预方法？<span class="arrow">▼</span></button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>马上离开当前环境，起身走动或接一杯冷水，打断重复思维链。</li>
+                            <li>进行2分钟高抬腿或俯卧撑，让身体疲劳感替代兴奋感。</li>
+                            <li>练习4-7-8呼吸法：吸气4秒、屏息7秒、呼气8秒，重复3次。</li>
+                            <li>打开手机备忘录写下此刻的感受与后顾之忧，让情绪外化。</li>
+                            <li>如果是在床上，立刻翻出被窝坐下读几页书，改变情境线索。</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question"><i>❓</i> 现代医学如何定义“性成瘾”？<span class="arrow">▼</span></button>
+                    <div class="faq-answer">
+                        <ul>
+                            <li>ICD-11中正式提出了“强迫性性行为障碍”这一诊断分类。</li>
+                            <li>核心特征是无法控制的强烈性冲动反复出现，导致显著痛苦或功能损害。</li>
+                            <li>诊断需排除物质因素或躯体疾病——单纯频率高不构成诊断。</li>
+                            <li>很多人担心自己是“成瘾”，其实只是阶段性自控力不足。</li>
+                            <li>专业评估应前往精神心理科进行，不必自行贴标签。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ===== 评论留言模块 ===== -->
+    <section class="section comment-section" id="section-comment">
+        <div class="container">
+            <div class="section-header">
+                <h2>读者手记</h2>
+                <p class="section-sub">每一条留言都是一次真诚的声援</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="comment-wrap">
+                <div class="comment-form-card">
+                    <form id="commentForm">
+                        <input type="text" placeholder="你的昵称" maxlength="20">
+                        <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                        <button type="submit" class="submit-btn">↑ 发布留言</button>
+                    </form>
+                </div>
+                <div class="comment-list" id="commentList">
+                    <!-- JS动态生成评论 -->
+                    <div style="text-align:center;padding:20px;color:var(--text-gray);">加载中...</div>
+                </div>
+            </div>
+            <div class="comment-list-tip" style="text-align:center;margin-top:20px;color:var(--text-gray);font-size:14px;">
+            </div>
+        </div>
+    </section>
+    <!-- ===== 页脚版权 ===== -->
+    <footer class="footer">
+        <p class="copyright">© 2026 清源健康 qingyuan-health.cn 版权所有</p>
+        <p class="disclaimer">免责声明：本站内容仅为健康信息参考，不构成医学诊断或治疗建议。如有身心健康问题，请及时咨询正规医疗机构专业人员。</p>
+    </footer>
+    <!-- 评论数据与渲染脚本 -->
+    <script>
+        // 评论数据池
+        const commentData = [
+            { nickname: "微光少年", tag: "热议", tagIcon: "🔥", content: "坚持了21天，前两天差点破功，后来试了高抬腿，真的有效！", time: "2026-02-18 14:32", likes: 356, replies: 23 },
+            { nickname: "下决心的小鹿", tag: "理性", tagIcon: "💡", content: "文章写得很中肯，尤其是关于“过度”的定义，终于不用每天数着天数焦虑了。", time: "2026-02-18 11:20", likes: 208, replies: 11 },
+            { nickname: "晨跑者阿甘", tag: "热门", tagIcon: "🔥", content: "跑步是yyds，每次跑到腿软什么心思都没了。强烈推荐！", time: "2026-02-17 22:45", likes: 892, replies: 45 },
+            { nickname: "匿名小鲸", tag: "观点", tagIcon: "💬", content: "我觉得比戒除更重要的接纳自己。越对抗越反弹，接纳才能放下。", time: "2026-02-17 18:10", likes: 167, replies: 12 },
+            { nickname: "青柠不酸", tag: "精彩", tagIcon: "✨", content: "原来不是只有我一个人这样……感谢这个页面让我觉得自己不是怪物。", time: "2026-02-16 23:55", likes: 423, replies: 30 },
+            { nickname: "夜跑的风", tag: "讨论", tagIcon: "💬", content: "那个4-7-8呼吸法真的有用！试了三次就冷静下来了。", time: "2026-02-16 19:08", likes: 245, replies: 18 },
+            { nickname: "西红柿炒蛋", tag: "精彩", tagIcon: "✨", content: "第45天，感觉皮肤变好了，睡眠质量也直线上升。", time: "2026-02-15 20:33", likes: 715, replies: 56 },
+            { nickname: "慢慢来比较快", tag: "理性", tagIcon: "💡", content: "文章里的生物学解释让我想通了，冲动就像海浪，总会退去。", time: "2026-02-15 09:27", likes: 138, replies: 7 },
+            { nickname: "大魔王本魔", tag: "热议", tagIcon: "🔥", content: "刚开始戒了三天就破了，自责得不行。这文章说破戒不用重新计算，给了我信心。", time: "2026-02-14 22:14", likes: 289, replies: 25 },
+            { nickname: "静水深流", tag: "观点", tagIcon: "💬", content: "支持清零重来的理念。不完美主义才能坚持到最后。", time: "2026-02-14 16:42", likes: 96, replies: 5 },
+            { nickname: "新生的薄荷", tag: "催更", tagIcon: "🎬", content: "希望多一些关于冥想引导的视频，一个人做容易走神。", time: "2026-02-13 21:09", likes: 143, replies: 9 },
+            { nickname: "不惑而行", tag: "好评", tagIcon: "👍", content: "页面干净简洁，内容很真诚。加油，希望帮助更多人。", time: "2026-02-13 12:05", likes: 88, replies: 3 },
+            { nickname: "小小航海家", tag: "讨论", tagIcon: "💬", content: "你们说运动替代真的能替代吗？我总感觉运动完反而更兴奋，是我打开方式不对吗？", time: "2026-02-12 23:17", likes: 54, replies: 22 },
+            { nickname: "不熬夜的小王", tag: "热门", tagIcon: "🔥", content: "睡前一小时不碰手机，真的能减少很多冲动。亲测有效！", time: "2026-02-12 18:48", likes: 310, replies: 19 },
+            { nickname: "纸鸢", tag: "精彩", tagIcon: "✨", content: "看到评论区有这么多人在努力，忽然觉得不孤单了。一起加油！", time: "2026-02-11 20:21", likes: 260, replies: 15 },
+            { nickname: "守望麦田", tag: "理性", tagIcon: "💡", content: "这篇文章的参考文献靠谱，不是那种吓唬人的伪科普。", time: "2026-02-11 10:36", likes: 112, replies: 4 },
+            { nickname: "云朵收藏家", tag: "好评", tagIcon: "👍", content: "设计很好看，内容也写得真诚。尤其喜欢FAQ的呈现方式。", time: "2026-02-10 22:02", likes: 76, replies: 2 },
+            { nickname: "边界感", tag: "观点", tagIcon: "💬", content: "戒除不是目的，活出生命力才是目的。大家别本末倒置。", time: "2026-02-10 15:30", likes: 168, replies: 13 },
+            { nickname: "自在如风", tag: "讨论", tagIcon: "💬", content: "有和我一样是强迫症性行为吗？看了医生正在治疗，希望越来越好。", time: "2026-02-09 20:15", likes: 92, replies: 18 },
+            { nickname: "晨光熹微", tag: "催更", tagIcon: "🎬", content: "想看更多关于“如何原谅自己”的视频，总觉得自责情绪很难处理。", time: "2026-02-09 08:44", likes: 133, replies: 8 },
+            { nickname: "一颗糖", tag: "热议", tagIcon: "🔥", content: "第10天打卡！每天都来评论区看看，感觉有力量。", time: "2026-02-08 23:19", likes: 402, replies: 31 },
+            { nickname: "深蓝", tag: "理性", tagIcon: "💡", content: "关于“梦境破戒”那一条回答真的帮到我，差点因为自责放弃。", time: "2026-02-08 17:56", likes: 145, replies: 6 },
+            { nickname: "夏木", tag: "精彩", tagIcon: "✨", content: "把手机放客厅充电，然后睡前看书，已经坚持5天了。", time: "2026-02-07 22:33", likes: 187, replies: 10 },
+            { nickname: "青苔", tag: "观点", tagIcon: "💬", content: "我觉得审核信息流很重要。每次刷到擦边内容就会破防，现在我取关了所有软色情。", time: "2026-02-07 19:21", likes: 274, replies: 16 },
+            { nickname: "逆风飞翔", tag: "好评", tagIcon: "👍", content: "这个页面适合分享给身边有需要但不好意思开口的朋友。", time: "2026-02-06 21:40", likes: 62, replies: 4 },
+            { nickname: "拾光者", tag: "讨论", tagIcon: "💬", content: "在减频的过程中反而学会了和身体对话，这是意外的收获。", time: "2026-02-06 14:22", likes: 104, replies: 7 },
+            { nickname: "Misty", tag: "热议", tagIcon: "🔥", content: "每次以为自己好了，结果一闲下来又犯，楼主有类似经验吗？", time: "2026-02-05 23:58", likes: 321, replies: 29 },
+            { nickname: "简单就好", tag: "理性", tagIcon: "💡", content: "我觉得关键是把生活填满，不是用“戒”的心态，而是用“建设”的心态。", time: "2026-02-05 10:17", likes: 198, replies: 14 },
+            { nickname: "Violet", tag: "精彩", tagIcon: "✨", content: "CBT那篇文章真的不错，我开始尝试记录自己的自动化思维。", time: "2026-02-04 20:03", likes: 87, replies: 5 },
+            { nickname: "路遥", tag: "催更", tagIcon: "🎬", content: "希望出一期“如何度过了最初的2周”的专题，好想知道大家的反应。", time: "2026-02-04 16:27", likes: 156, replies: 11 },
+            { nickname: "暮色", tag: "讨论", tagIcon: "💬", content: "我发现下午四五点最容易冲动，有人和我一样吗？这个时段怎么应对？", time: "2026-02-03 18:44", likes: 134, replies: 20 },
+            { nickname: "破晓", tag: "好评", tagIcon: "👍", content: "已经推荐给了两个兄弟，希望我们都能重新掌控生活。", time: "2026-02-03 09:12", likes: 53, replies: 2 },
+            { nickname: "山风", tag: "讨论", tagIcon: "💬", content: "酒真的不能碰，喝了之后意志力直接归零……血泪教训。", time: "2026-02-02 23:34", likes: 221, replies: 17 },
+            { nickname: "Alicein", tag: "理性", tagIcon: "💡", content: "还是建议就医，如果有强迫性行为困扰，专业药物+心理治疗才是最靠谱的。", time: "2026-02-02 13:56", likes: 176, replies: 12 },
+            { nickname: "起风了", tag: "热议", tagIcon: "🔥", content: "第30天！感觉头脑清晰了很多，也不那么焦虑了。", time: "2026-02-01 21:18", likes: 488, replies: 35 },
+            { nickname: "咸鱼想翻身", tag: "观点", tagIcon: "💬", content: "其实每次的自责才是最伤人的。放下自我攻击，才会真正改变。", time: "2026-02-01 11:05", likes: 263, replies: 21 },
+            { nickname: "Lumos", tag: "精彩", tagIcon: "✨", content: "用了文中的“冷水+快走”组合，成功避免了两次破戒。谢谢！", time: "2026-01-31 22:47", likes: 142, replies: 8 },
+            { nickname: "浅川", tag: "讨论", tagIcon: "💬", content: "大家有没有觉得独居的人更容易犯？感觉孤独感是催化剂。", time: "2026-01-31 16:33", likes: 247, replies: 30 },
+            { nickname: "老张", tag: "好评", tagIcon: "👍", content: "70后人来看，说得有道理。不过我们那个年代都是靠干活。", time: "2026-01-30 19:50", likes: 68, replies: 6 },
+            { nickname: "阿泽", tag: "热议", tagIcon: "🔥", content: "文章里说前额叶控制力，说的太对了。我就是越累越想刷手机。", time: "2026-01-30 10:26", likes: 113, replies: 7 },
+            { nickname: "BlueNote", tag: "理性", tagIcon: "💡", content: "建议别只看文章，最好配合线下运动或者爱好，转移注意力才是根本。", time: "2026-01-29 23:44", replies: 11, likes: 189 },
+            { nickname: "一只竹笋", tag: "观点", tagIcon: "💬", content: "“不是戒掉欲望，而是学会与欲望相处。”这句话我抄下来了。", time: "2026-01-29 17:19", likes: 325, replies: 23 },
+            { nickname: "Zzz", tag: "催更", tagIcon: "🎬", content: "希望能出一个“夜间冲动应对”的音频，夜里不想看屏幕。", time: "2026-01-28 22:08", likes: 92, replies: 5 },
+            { nickname: "半山听雨", tag: "热门", tagIcon: "🔥", content: "看完了整篇文章，觉得最有用的是“记录触发场景”。我发现压力大的时候最容易。", time: "2026-01-28 09:50", likes: 286, replies: 19 },
+            { nickname: "书虫", tag: "精彩", tagIcon: "✨", content: "配合《自控力》这本书一起看，效果加倍，推荐大家。", time: "2026-01-27 20:15", likes: 124, replies: 9 },
+            { nickname: "小岛", tag: "好评", tagIcon: "👍", content: "页面加载很快，内容也很有帮助，收藏了。", time: "2026-01-27 12:32", likes: 45, replies: 1 },
+            { nickname: "岩岩", tag: "讨论", tagIcon: "💬", content: "打卡第一天，希望一个月后能回来说一句“我做到了”。", time: "2026-01-26 23:11", likes: 532, replies: 43 },
+            { nickname: "皮卡丘", tag: "热议", tagIcon: "🔥", content: "睡前把手机放客厅，真的很有效。强烈建议试试。", time: "2026-01-26 18:20", likes: 213, replies: 14 },
+            { nickname: "Carlo", tag: "理性", tagIcon: "💡", content: "关于前列腺的那条faq很暖，终于有人不吓唬人了。", time: "2026-01-25 22:36", likes: 149, replies: 8 },
+            { nickname: "树洞里的猫", tag: "观点", tagIcon: "💬", content: "有时候自律不如习惯养成。环境设计真的很重要。", time: "2026-01-25 08:50", likes: 274, replies: 16 }
+        ];
+        // 时间排序(降序)
+        commentData.sort((a, b) => new Date(b.time) - new Date(a.time));
+        // 渲染评论
+        const commentList = document.getElementById('commentList');
+        const avatars = ['🐱','🐶','🦊','🐻','🐼','🐨','🦁','🐯','🐸','🐙'];
+        function renderComments() {
+            let html = '';
+            commentData.forEach((item, idx) => {
+                const avatar = avatars[idx % avatars.length];
+                html += `
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <span class="avatar">${avatar}</span>
+                            <span class="nickname">${item.nickname}</span>
+                            <span class="time">${item.time}</span>
+                        </div>
+                        <div class="comment-tag">${item.tagIcon} ${item.tag}</div>
+                        <p class="comment-content">${item.content}</p>
+                        <div class="comment-footer">
+                            <span class="reply-btn">↩ 回复</span>
+                            <span class="like">👍 ${item.likes}</span>
+                            <span class="like">💬 ${item.replies}</span>
+                        </div>
+                    </div>
+                `;
+            });
+            html += '<div class="load-more">向下滑动查看更多留言<i>▼</i></div>';
+            commentList.innerHTML = html;
+        }
+        renderComments();
+        // 留言发布
+        document.getElementById('commentForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const form = e.target;
+            const name = form.querySelector('input').value.trim();
+            const msg = form.querySelector('textarea').value.trim();
+            if (!name || !msg) return;
+            const newComment = {
+                nickname: name.length > 10 ? name.slice(0, 10) : name,
+                tag: '新留言',
+                tagIcon: '📢',
+                content: msg,
+                time: new Date().toISOString().replace('T', ' ').slice(0, 16),
+                likes: 0,
+                replies: 0
+            };
+            commentData.unshift(newComment);
+            renderComments();
+            form.querySelector('input').value = '';
+            form.querySelector('textarea').value = '';
+        });
+    </script>
+    <!-- 粒子与交互脚本 -->
+    <script>
+        // 粒子背景 - Banner
+        const canvas = document.getElementById('hero-particles');
+        const ctx = canvas.getContext('2d');
+        let width, height, particles = [];
+        function resizeCanvas() {
+            const banner = document.querySelector('.banner');
+            width = canvas.width = banner.clientWidth;
+            height = canvas.height = banner.clientHeight;
+        }
+        function createParticles() {
+            particles = [];
+            const count = Math.min(60, Math.floor(width / 16));
+            for (let i = 0; i < count; i++) {
+                particles.push({
+                    x: Math.random() * width,
+                    y: Math.random() * height,
+                    vx: (Math.random() - 0.5) * 0.6,
+                    vy: (Math.random() - 0.5) * 0.6,
+                    r: Math.random() * 2 + 1,
+                    o: Math.random() * 0.5 + 0.1
+                });
+            }
+        }
+        function drawParticles() {
+            ctx.clearRect(0, 0, width, height);
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > width) p.vx *= -1;
+                if (p.y < 0 || p.y > height) p.vy *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255,255,255,${p.o * 0.4})`;
+                ctx.fill();
+            });
+            requestAnimationFrame(drawParticles);
+        }
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            createParticles();
+        });
+        resizeCanvas();
+        createParticles();
+        drawParticles();
+        // 滚动进度条
+        const progressBar = document.getElementById('progress-bar');
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+        // FAQ手风琴
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                faqItems.forEach(i => i.classList.remove('active'));
+                if (!isActive) item.classList.add('active');
+            });
+        });
+        // 移动端菜单
+        document.getElementById('menuToggle').addEventListener('click', function() {
+            document.getElementById('navMenu').classList.toggle('active');
+        });
+    </script>
+    <!-- ===== JSON-LD结构化数据 ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [{
+        "@type": "Question",
+        "name": "撸管频率多高才算过度？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "医学上没有统一标准，关键看是否影响正常生活功能。若出现疲劳、注意力下降、回避社交等信号，提示需要关注。"
+        }
+      }, {
+        "@type": "Question",
+        "name": "戒除期间出现梦境破戒算失败吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "梦境中的行为属于潜意识映射并非主观选择，梦遗也是自然的生理排解机制，不应算作失败，继续执行计划即可。"
+        }
+      }, {
+        "@type": "Question",
+        "name": "自慰成瘾与前列腺疾病有直接关联吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "适度自慰不直接导致前列腺疾病，过度频繁可能引起局部充血，但多数与平衡度有关，如有不适应及时就医。"
+        }
+      }, {
+        "@type": "Question",
+        "name": "戒除后身体机能真的会恢复吗？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "多数人在减少频率后精力水平和思维清晰度会改善，但恢复需要配合运动、睡眠、营养的整体调整。"
+        }
+      }, {
+        "@type": "Question",
+        "name": "深夜冲动来袭时可以借助哪些即时干预方法？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "离开环境、做高抬腿、4-7-8呼吸法、写下感受或翻看书籍都是有效的即时打断策略。"
+        }
+      }, {
+        "@type": "Question",
+        "name": "现代医学如何定义性成瘾？",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ICD-11中提出了强迫性性行为障碍的诊断，核心是失控的冲动导致显著痛苦和功能损害，需由专业医生评估。"
+        }
+      }]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "识别成瘾信号的三个关键时刻",
+      "description": "什么时间、什么场景、什么情绪最容易触发冲动？学会识别才能提前设防。",
+      "thumbnailUrl": "https://qingyuan-health.cn/img/video-cognition.jpg",
+      "uploadDate": "2026-01-08",
+      "duration": "PT8M26S"
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Article",
+      "name": "过度自慰的生理信号与健康阈值参考",
+      "headline": "身体发出哪些信号意味着频率可能过高？",
+      "datePublished": "2026-02-15",
+      "description": "从疲乏度、专注力、激素水平等维度给出通俗判断标准。",
+      "author": { "@type": "Organization", "name": "清源健康" }
+    }
+    </script>
+</body>
+</html>
